@@ -1,0 +1,10 @@
+Aprendiz: Pedro Pablo Rivas Arboleda
+Ficha de caracterizacion: 3336129
+Programa: Tecnologo en Analisis y Desarrollo de Software (ADSO)
+Proyecto Formativo: Smart Meal
+Evidencia: GA7-220501096-AA2-EV02 - Modulos de software codificados y probados (Servlets + JSP + JDBC)
+
+Enlace del repositorio remoto (GitHub):
+https://github.com/pedropablorivas/smartmeal-servlets-jsp-aa2-ev02.git
+
+(Nota: Reemplaza la URL anterior con el enlace exacto de tu repositorio publico en GitHub).

@@ -1,0 +1,12 @@
+target/
+*.class
+*.war
+*.jar
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+nb-configuration.xml
+.DS_Store
